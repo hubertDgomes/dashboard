@@ -11,7 +11,7 @@ const ShowProduct = () => {
 
   
   useEffect(() => {
-    fetch("http://localhost:3000/product/show")
+    fetch("https://productapi-4ccz.onrender.com/product/show")
     .then((res) => res.json())
     .then((data) => setData(data));
   }, []);

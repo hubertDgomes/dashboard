@@ -35,7 +35,7 @@ const AddProduct = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:3000/product/send",
+        "https://productapi-4ccz.onrender.com/product/send",
         formData
       );
 

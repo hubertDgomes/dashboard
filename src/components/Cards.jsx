@@ -2,7 +2,7 @@ import React from "react";
 
 const Cards = ({ img, name, description, id, onDelete }) => {
   const handleDlt = async (id) => {
-    const res = await fetch(`http://localhost:3000/product/del/${id}`, {
+    const res = await fetch(`https://productapi-4ccz.onrender.com/product/del/${id}`, {
       method: "DELETE",
     });
     if (res.ok) {
